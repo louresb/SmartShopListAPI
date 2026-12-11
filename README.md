@@ -1,3 +1,5 @@
+<!-- readme-language: en-US -->
+
 # SmartShopList 
 
 [![licence mit](https://img.shields.io/badge/licence-MIT-blue.svg)](https://github.com/louresb/SmartShopListApp/blob/main/LICENSE)
